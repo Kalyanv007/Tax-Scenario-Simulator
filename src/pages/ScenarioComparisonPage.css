@@ -1,0 +1,15 @@
+.scenario-comparison-page {
+    background-color: black;
+    min-height: 100vh;
+    padding: 2rem;
+    color: white;
+    font-family: 'Courier New', monospace;
+  }
+  
+  .scenario-comparison-page h1 {
+    color: darkorange;
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid dimgray;
+    padding-bottom: 1rem;
+  }

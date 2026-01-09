@@ -1,0 +1,74 @@
+.comparison-container {
+    background-color: black;
+    min-height: 100vh;
+    padding: 2rem;
+    color: white;
+}
+
+.scenario-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.tab {
+    padding: 0.5rem 1rem;
+    background-color: darkslategray;
+    cursor: pointer;
+    border: 1px solid darkorange;
+    font-weight: bold;
+}
+
+.tab.active {
+    background-color: darkorange;
+    color: black;
+}
+
+.add-tab {
+    background-color: black;
+    color: darkorange;
+    border: 1px dashed darkorange;
+}
+
+.scenario-editor {
+    background-color: darkslategray;
+    padding: 1.5rem;
+    border: 2px solid darkorange;
+    margin-bottom: 2rem;
+    display: none;
+}
+
+.scenario-editor.active {
+    display: block;
+}
+
+.input-group {
+    margin-bottom: 1rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: silver;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.5rem;
+    background-color: dimgray;
+    color: white;
+    border: 2px solid black;
+}
+
+.result-display {
+    background-color: saddlebrown;
+    color: white;
+    padding: 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}

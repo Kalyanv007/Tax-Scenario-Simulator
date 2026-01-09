@@ -1,0 +1,71 @@
+.landing-container {
+    background-color: black;
+    min-height: 100vh;
+    padding: 2rem;
+    color: white;
+    border-top: 3px solid darkorange;
+}
+
+.landing-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid dimgray;
+}
+
+.landing-header h1 {
+    color: darkorange;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.landing-header p {
+    color: silver;
+    font-size: 1.1rem;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.option-card {
+    background-color: darkslategray;
+    border: 2px solid darkorange;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    min-height: 180px;
+}
+
+.option-card:hover {
+    background-color: dimgray;
+    transform: translateY(-5px);
+}
+
+.option-card h2 {
+    color: darkorange;
+    margin-top: 0;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.option-card p {
+    color: silver;
+    margin-bottom: 2rem;
+}
+
+.card-icon {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    color: darkorange;
+    font-size: 1.5rem;
+    font-weight: bold;
+}

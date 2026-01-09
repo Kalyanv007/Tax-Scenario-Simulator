@@ -1,0 +1,24 @@
+.brackets-container {
+    text-align: center;
+    background-color: lightyellow;
+    padding: 20px;
+    height: 100vh;
+  }
+  
+  h2 {
+    color: goldenrod;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  li {
+    font-size: large;
+    color: brown;
+    margin: 5px;
+    padding: 5px;
+    border-bottom: 2px solid black;
+  }
+  

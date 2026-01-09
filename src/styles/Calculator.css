@@ -1,0 +1,37 @@
+.calculator-container {
+    text-align: center;
+    background-color: lightgray;
+    padding: 20px;
+    height: 100vh;
+  }
+  
+  h2 {
+    color: darkred;
+  }
+  
+  input {
+    padding: 10px;
+    border: 2px solid black;
+    font-size: medium;
+    margin: 10px;
+  }
+  
+  button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    font-size: medium;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: darkgreen;
+  }
+  
+  p {
+    font-size: large;
+    color: darkblue;
+    font-weight: bold;
+  }
+  

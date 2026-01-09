@@ -1,0 +1,27 @@
+.deductions-container {
+    text-align: center;
+    background-color: lightcoral;
+    padding: 20px;
+    height: 100vh;
+  }
+  
+  h2 {
+    color: darkred;
+  }
+  
+  p {
+    font-size: large;
+    font-weight: bold;
+  }
+  
+  ul {
+    list-style-type: square;
+    padding: 0;
+  }
+  
+  li {
+    font-size: large;
+    color: darkblue;
+    margin: 5px;
+  }
+  

@@ -1,0 +1,95 @@
+import React from "react";
+import "./App.css";
+
+function App() {
+  // Timetable data (5 periods for each day)
+  const timetable = [
+    {
+      day: "Monday",
+      periods: ["Math", "Science", "English", "History", "Art"],
+    },
+    {
+      day: "Tuesday",
+      periods: ["Science", "Math", "Geography", "English", "Music"],
+    },
+    {
+      day: "Wednesday",
+      periods: ["English", "History", "Math", "Science", "PE"],
+    },
+    {
+      day: "Thursday",
+      periods: ["Geography", "English", "Science", "Math", "Drama"],
+    },
+    {
+      day: "Friday",
+      periods: ["Math", "Art", "English", "Science", "History"],
+    },
+  ];
+
+  return (
+    <div className="App">
+      <h1>School Time Table</h1>
+      <div className="timetable">
+        {timetable.map((dayData, index) => (
+          <div key={index} className="day">
+            <h2>{dayData.day}</h2>
+            <ul>
+              {dayData.periods.map((period, idx) => (
+                <li key={idx}>
+                  Period {idx + 1}: {period}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default App;
+.App {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  h1 {
+    color: #333;
+  }
+  
+  .timetable {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  
+  .day {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .day h2 {
+    margin-bottom: 10px;
+    color: #555;
+  }
+  
+  .day ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .day li {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 8px;
+    margin: 5px 0;
+    font-size: 14px;
+  }
